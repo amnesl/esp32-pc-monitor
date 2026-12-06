@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pio/
+data/
+work/
+prebuilt/
+sensors/bin/
+sensors/obj/
+sensors/bin-published/
+*.zip
+.vs/
